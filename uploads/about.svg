@@ -1,0 +1,9 @@
+<svg width="600" height="400" xmlns="http://www.w3.org/2000/svg">
+    <rect width="600" height="400" fill="#1B4F72"/>
+    <circle cx="300" cy="180" r="80" fill="#2E7D32"/>
+    <text x="300" y="190" font-family="Arial" font-size="24" fill="white" text-anchor="middle">H&B</text>
+    <text x="300" y="230" font-family="Arial" font-size="16" fill="#FFD700" text-anchor="middle">Computer Education</text>
+    <text x="300" y="260" font-family="Arial" font-size="12" fill="white" text-anchor="middle">Since 2014</text>
+    <rect x="100" y="300" width="400" height="60" rx="10" fill="#2E7D32"/>
+    <text x="300" y="335" font-family="Arial" font-size="14" fill="white" text-anchor="middle">Excellence in IT Education</text>
+</svg>
